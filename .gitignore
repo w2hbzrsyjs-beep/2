@@ -1,0 +1,4 @@
+*.o
+*.exe
+/sed_simplified
+*.tmp
